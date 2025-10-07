@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo - Laynne Beatriz</title>
+    <style>
+        /* ======= LAYOUT PRINCIPAL ======= */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;              /* Flexbox aplicado */
+            flex-direction: column;     /* empilha header + conteúdo */
+            min-height: 100vh;
+        }
+
+        .content {
+            display: flex;              /* Flexbox para sidebar + main */
+            flex: 1;
+            min-height: 0;
+        }
+
+        /* ======= SIDEBAR ======= */
+        .sidebar {
+            background-color: #1e293b;
+            color: white;
+            width: 280px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;    /* elementos em coluna */
+            align-items: center;       /* centraliza horizontal */
+            justify-content: flex-start;
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid rgba(255,255,255,0.12);
+        }
+
+        .person-name {
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        /* Contatos em linha com Flexbox */
+        .contact-info {
+            display: flex;              /* Flexbox horizontal */
+            flex-direction: column;
+            gap: 8px;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        .contact-row {
+            display: flex;              /* ícone + texto lado a lado */
+            align-items: center;
+            gap: 6px;
+            justify-content: center;
+        }
+
+        .contact-row strong {
+            min-width: 70px;
+            text-align: right;
+        }
+
+        /* ======= CONTEÚDO PRINCIPAL ======= */
+        .main {
+            flex: 1;
+            padding: 30px;
+            background-color: #f1f5f9;
+            overflow: auto;
+            display: flex;
+            flex-direction: column; /* organiza seções em coluna */
+            gap: 20px;
+        }
+
+        .section {
+            display: flex;              /* título + conteúdo lado a lado */
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .section-header {
+            display: flex;              /* Título alinhado ao centro */
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-header h2 {
+            color: #1e293b;
+            margin: 0;
+            font-size: 20px;
+            border-bottom: 2px solid #1e293b;
+            flex: 1;
+            padding-bottom: 4px;
+        }
+
+        /* Blocos de experiência lado a lado com Flexbox */
+        .experience-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .experience-item {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Responsividade */
+        @media (max-width: 700px) {
+            .content {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+            }
+            .contact-row strong {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <img src="foto.png" alt="Foto de perfil">
+            <div class="person-name">Laynne Beatriz Freitas de Morais</div>
+
+            <div class="contact-info">
+                <div class="contact-row">
+                    <strong>Email:</strong>
+                    <span>beatrizmorais132@gmail.com</span>
+                </div>
+                <div class="contact-row">
+                    <strong>Telefone:</strong>
+                    <span>(84) 98646-0385</span>
+                </div>
+                <div class="contact-row">
+                    <strong>Cidade:</strong>
+                    <span>Colatina - ES</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Conteúdo principal -->
+        <main class="main">
+            <section class="section">
+                <div class="section-header">
+                    <h2>Formação Acadêmica</h2>
+                </div>
+                <ul>
+                    <li>Graduada em Administração - Universidade Paulista (2020 - 2025)</li>
+                    <li>Tecnologia em Sistemas para Internet - IFES (2025 - andamento)</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <h2>Experiência Profissional</h2>
+                </div>
+
+                <div class="experience-list">
+                    <div class="experience-item">
+                        <strong>Assistente Administrativo</strong>
+                        <span>B3 Representações Comerciais (2022 - 2024)</span>
+                    </div>
+                    <div class="experience-item">
+                        <strong>Estagiária Administrativo</strong>
+                        <span>Temp Clean Produtos de Limpeza LTDA (2022)</span>
+                    </div>
+                    <div class="experience-item">
+                        <strong>Auxiliar de Escritório Geral</strong>
+                        <span>GMX Tecnologia e Serviços Eireli (2020 - 2021)</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

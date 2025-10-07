@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo - Laynne Beatriz</title>
+    <style>
+        /* Estilos gerais */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex; /* layout principal: header + conteúdo */
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Cabeçalho com nome centralizado */
+        header.site-header {
+            width: 100%;
+            text-align: center;
+            padding: 24px 16px;
+            background: transparent;
+        }
+
+        header.site-header h1 {
+            margin: 0;
+            font-size: 28px;
+            color: #0f172a;
+            line-height: 1.1;
+        }
+
+        /* Container que segura a coluna lateral e o conteúdo principal */
+        .content {
+            display: flex;
+            flex: 1; /* ocupa o restante da altura */
+            min-height: 0; /* permite overflow no conteúdo principal */
+        }
+
+        /* Coluna lateral (perfil) */
+        .sidebar {
+            background-color: #1e293b;
+            color: white;
+            width: 280px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center; /* centraliza verticalmente */
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid rgba(255,255,255,0.12);
+        }
+
+        .sidebar .person-name {
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .sidebar p {
+            text-align: center;
+            margin: 6px 0;
+            font-size: 14px;
+            line-height: 1.2;
+        }
+
+        /* Conteúdo principal */
+        .main {
+            flex: 1; /* ocupa o espaço restante */
+            padding: 30px;
+            background-color: #f1f5f9;
+            overflow: auto;
+        }
+
+        .main h2 {
+            color: #1e293b;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Responsividade para telas pequenas */
+        @media (max-width: 700px) {
+            .content {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- header removido conforme solicitado (nome movido para a sidebar) -->
+
+    <div class="content">
+        <!-- Coluna lateral -->
+        <aside class="sidebar">
+            <img src="foto.png" alt="Foto de perfil">
+            <div class="person-name">Laynne Beatriz Freitas de Morais</div>
+            <p><strong>Email:</strong><br> beatrizmorais132@gmail.com</p>
+            <p><strong>Telefone:</strong><br> (84) 98646-0385</p>
+            <p><strong>Cidade:</strong><br> Colatina - ES</p>
+        </aside>
+
+        <!-- Conteúdo principal -->
+        <div class="main">
+        <h2>Formação Acadêmica</h2>
+        <ul>
+            <li>Graduada em Administração - Universidade Paulista (2020 - 2025)</li>
+            <li>Tecnologia em Sistemas para Internet - IFES (2025 - andamento)</li>
+        </ul>
+
+        <h2>Experiência Profissional</h2>
+        <ul>
+            <li>Assistente Administrativo - B3 Representações Comerciais (2022 - 2024)</li>
+            <li>Estagiária Administrativo - Temp Clean Produtos de Limpeza LTDA (2022)</li>
+            <li>Auxiliar de Escritório Geral - GMX Tecnologia e Serviços Eireli (2020 - 2021)</li>
+        </ul>
+    </div>
+</body>
+</html>
